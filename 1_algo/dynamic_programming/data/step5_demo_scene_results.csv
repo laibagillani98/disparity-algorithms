@@ -1,0 +1,5 @@
+Method,MAE (px),Runtime (s)
+Pixel-based SAD (earlier work),8.338338851928711,0.028744791000008263
+"3x3 cost, winner takes all (DP cost, P=0)",6.69578742980957,
+Block-based SAD 9x9 (earlier work),4.521760940551758,0.047016415999962646
+"Dynamic programming (P1=0.04, P2=0.2)",3.2715001106262207,0.08415204199997106
